@@ -53,3 +53,15 @@
 | Moisture/air control | Ventilation fan | Air vents | Exhaust blower | Natural ventilation |
 | Compost collection | Collection container | Removable bin | Drawer-type tray | Compost bag |
 | Power supply | Battery | AC supply | Solar panel | Battery + solar panel |
+
+## Concept Design
+
+| Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|---|---|---|---|---|
+| Waste breakdown | Motorised chopper blades | Manual turning/mixing | No shredding | Motorised chopper blades |
+| Decomposition method | Active aerobic, heat-assisted | Passive aerobic (tumbled) | Passive aerobic | Heat-and-dry |
+| Heating | Electric heating element | None | None | Electric heating element |
+| Aeration | Fan-forced air jets | Manual rotation | Passive vents | Passive vent + fan |
+| Moisture control | Sensor + solenoid valve | None/manual | None/manual | None/manual |
+| Temperature monitoring | Sensor + auto fan/heater | None | None (optional solar) | Digital sensor + display |
+| Power source | AC supply | Manual | Battery + solar panel | AC supply |
