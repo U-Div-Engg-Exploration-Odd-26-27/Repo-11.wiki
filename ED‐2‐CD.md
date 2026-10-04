@@ -65,3 +65,29 @@
 | Moisture control | Sensor + solenoid valve | None/manual | None/manual | None/manual |
 | Temperature monitoring | Sensor + auto fan/heater | None | None (optional solar) | Digital sensor + display |
 | Power source | AC supply | Manual | Battery + solar panel | AC supply |
+
+## Function Tree
+
+**Compost Making Project**
+
+**Main Function:** Turn kitchen and garden waste into nutrient-rich compost.
+
+### 1. Shred & Mix
+*Reduce size and mix for better decomposition.*
+- Shred blades (fragments the waste into smaller pieces)
+- Rotate blades (mixes the material completely)
+- Ensure uniform mixing (even particle size)
+
+### 2. Control Heat
+*Control temperature for optimal decomposition.*
+- Sensor-based heat monitoring
+- Regulated heating or cooling as needed
+
+### 3. Manage Moisture
+*Keep the right moisture level for decomposition.*
+- Collect excess liquid separately
+- Drainage mechanism prevents moisture accumulation
+
+### 4. Collect Compost
+*Store the final product for use.*
+- Processed solid material is collected in a removable tray for easy extraction
