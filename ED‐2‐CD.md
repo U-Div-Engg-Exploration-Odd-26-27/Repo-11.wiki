@@ -41,3 +41,15 @@
 17. Provide a compost collection outlet/container (bottom).
 18. Provide removable parts/easy-access panels.
 19. Provide a stable, compact, and enclosed structure with proper wiring and safety features.
+
+## Morphological Chart
+
+| Function | Option 1 | Option 2 | Option 3 | Option 4 |
+|---|---|---|---|---|
+| Waste input | Kitchen waste inlet | Hopper | Feeding tray | Manual loading |
+| Waste size reduction | Shredder blades | Rotary cutter | Grinding drum | Crushing plate |
+| Mixing/composting | Rotating mixer | Stirring blades | Agitator shaft | Drum mixer |
+| Heating/drying | Heating plate | Heating coil | Hot-air blower | Solar heater |
+| Moisture/air control | Ventilation fan | Air vents | Exhaust blower | Natural ventilation |
+| Compost collection | Collection container | Removable bin | Drawer-type tray | Compost bag |
+| Power supply | Battery | AC supply | Solar panel | Battery + solar panel |
