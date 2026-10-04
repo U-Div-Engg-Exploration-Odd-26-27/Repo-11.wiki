@@ -48,4 +48,25 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | 0 | Comparable enclosure and electrical safety to datum |
-| Ease of use | -6 | Separate
+| Ease of use | -6 | Separate compost collection container is not provided as in datum, the finished compost should be manually collected directly from the processing chamber |
+| Portability | 8 | Single compact box housing, lighter/easier to move than datum's chamber-and-tray setup |
+| Use of standard | 0 | Uses comparable standard parts to datum |
+| Cost | 10 | Off-the-shelf mixer grinder blades for shredding and a ceramic bulb holder for heating instead of custom-fabricated parts, making it significantly cheaper |
+
+### Design 4
+| Objective | Score Allocated | Justification |
+|---|---|---|
+| Safety | 0 | Similar safety profile to datum (enclosed drum, standard motor guarding) |
+| Ease of use | -6 | External stand-mounted drum requires more effort to load, rotate, and monitor than datum |
+| Portability | 8 | Stand-mounted drum is more maneuverable/movable than datum's fixed chamber |
+| Use of standard | 0 | Comparable standard components to datum |
+| Cost | 0 | Larger frame and drum offset by a simpler single-motor drive, net cost similar to datum |
+
+### Design 5
+| Objective | Score Allocated | Justification |
+|---|---|---|
+| Safety | 0 | Comparable enclosure and safety features to datum |
+| Ease of use | 6 | Top hopper feed makes loading waste easier/faster than datum's method |
+| Portability | -8 | Hopper adds height and bulk, making it harder to move than the compact datum |
+| Use of standard | 0 | Comparable standard components to datum |
+| Cost | 5 | Hopper feed mechanism adds modest cost over datum, less than the more complex twin-shaft design |
