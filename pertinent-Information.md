@@ -1,27 +1,31 @@
-## 1. Specifications
+# Smart Food Waste Composter Project
 
-| Parameter | Details |
-| :--- | :--- |
-| **Brand** | EcoSense Pro |
-| **Automation** | Fully automatic |
-| **Capacity** | 21 Liters (Up to 1.5 kg of food waste per day) |
-| **Composting Cycle** | 24 Hours (utilizes specialized Bacillus microbes) |
-| **Noise Level** | 24 dB (Silent operation) |
-| **Power Consumption** | Consumes ~0.047 kW/hr |
-| **Odor Control** | Triple-layer filtration system (organic additive, mesh filter, and activated carbon filter) |
+## Product Information
 
----
+**Product Name:** EcoSense Pro Smart Food Waste Composter 21L  
+**Brand:** EcoSense Pro  
+**Rating:** 5.0 ⭐ (2 Reviews)  
+**Colour:** Grey / Silver  
 
-## 2. Dimension
-
-- **Color:** Silver / Grey (also available in Oyster White)
-- **Daily Processing Rate:** Up to 1.5 kg / day (recovers ~90% waste volume)
+### Key Features & Specifications
+- **Capacity:** 21 Liters (Organic Waste Converter for Home)
+- **Composting Time:** 24-Hour Composting Cycle
+- **Noise Level:** 24 dB Silent Operation
+- **Automation:** Automatic kitchen organic waste processing
 
 ---
 
-## 3. Features
+## ESP32 Environment Setup Guide
+*(KLE Technological University - Engineering Exploration)*
 
-* **Continuous Loading** — Add scraps throughout the day without waiting for batches or cycles to complete[cite: 1].
-* **Real Composting Action** — Utilizes Bacillus microbes to decompose fats, proteins, and carbohydrates into nutrient-rich compost[cite: 1].
-* **Integrated Display** — Built-in weight display tracks exact waste diverted from landfills[cite: 1].
-* **Ultra-Quiet Operation** — Operates at 24 dB for whisper-quiet home kitchen integration[cite: 1].
+Follow these instructions to set up the ESP32 microcontroller for monitoring and controlling the smart composter project.
+
+### 1. Install Arduino IDE
+1. Download and install the latest **Arduino IDE** from the official website ([arduino.cc](https://www.arduino.cc)).
+2. Complete the installation using default settings.
+
+### 2. Install ESP32 Board Support
+1. Open **Arduino IDE** → **File** → **Preferences**.
+2. In **Additional Boards Manager URLs**, add:
+   ```text
+   [https://espressif.github.io/arduino-esp32/package_esp32_index.json](https://espressif.github.io/arduino-esp32/package_esp32_index.json)
