@@ -1,4 +1,7 @@
 # Smart Food Waste Composter Project
+<img width="738" height="1600" alt="WhatsApp Image 2026-10-05 at 9 14 47 AM" src="https://github.com/user-attachments/assets/55895fd8-4ac9-46d8-bded-b9d94cbba88c" />
+
+
 
 ## Product Information
 
