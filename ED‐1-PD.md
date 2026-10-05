@@ -51,8 +51,8 @@ Indian household, and compact enough for a kitchen counter or balcony.
 
 Constraints
 1. Dimensions: [fill in your target size, e.g. ~30 cm wide/deep, ~40 cm height]
-2. Cost: Total manufacturing cost should not exceed ₹[your budget target]
+2. Cost: Total manufacturing cost should not exceed ₹6000
 3. Safety: Must be safe around children and pets; no exposed heating elements.
-4. Capacity: Should handle at least [X] kg/day of kitchen waste.
-5. Leachate storage: Tank should last at least [X] days before emptying.
+4. Capacity: Should handle at least 2-3 kg/day of kitchen waste.
+5. Leachate storage: Tank should last at least 5-7 days before emptying.
 6. Odor: Must not produce noticeable odor during normal indoor operation.
