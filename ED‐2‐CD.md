@@ -58,13 +58,13 @@
 
 | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |---|---|---|---|---|
-| Waste breakdown | Motorised chopper blades | Manual turning/mixing | No shredding | Motorised chopper blades |
-| Decomposition method | Active aerobic, heat-assisted | Passive aerobic (tumbled) | Passive aerobic | Heat-and-dry |
-| Heating | Electric heating element | None | None | Electric heating element |
-| Aeration | Fan-forced air jets | Manual rotation | Passive vents | Passive vent + fan |
-| Moisture control | Sensor + solenoid valve | None/manual | None/manual | None/manual |
-| Temperature monitoring | Sensor + auto fan/heater | None | None (optional solar) | Digital sensor + display |
-| Power source | AC supply | Manual | Battery + solar panel | AC supply |
+| Waste Input | Kitchen waste inlet | Hopper | Feeding tray | Manual loading |
+| Waste size reduction | Shredder Blade | Rotary Cutter | Grinding Drum | Crushing plate |
+| Mixing /Composting | Rotating mixer | Stirring Blade | Agitator shaft | Drum Mixer |
+| Heating/drying | Heating plate | Heating coil | Cartridge heater | Infrared Heat Bulb |
+| Moisture/air control | Ventilation fan | Air vents | Exhaust Blower | Natural Ventillation |
+| Compost collection | Collection Container | Removable bin | Drawer type tray | Composting bag |
+| Power source | Battery | AC supply | Solar panel | Battery+Solar panel |
 
 ## Function Tree
 
