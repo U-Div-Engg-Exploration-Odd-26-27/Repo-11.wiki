@@ -10,10 +10,11 @@ Function clustering regrouped from the 5-unit function tree (22 sub-functions).
 
 | SL. No. | Subsystem |
 |---|---|
-| 1 | Material intake and volume reduction |
-| 2 | Decomposition and environmental control |
-| 3 | Product harvest and telemetry |
-
+| 1 | Shredding and Mixing unit |
+| 2 | Aeration unit |
+| 3 | Controlled heating unit |
+| 4 | Moisture control and Liquid Separation unit  |
+| 5 | Compost collection unit |
 ## Activity 3: Interaction Details
 
 ### Subsystem 1 — Interactions
