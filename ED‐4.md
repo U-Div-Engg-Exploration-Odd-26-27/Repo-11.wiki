@@ -3,6 +3,7 @@
 **Compost Making Machine**
 
 Function clustering regrouped from the 5-unit function tree (22 sub-functions).
+<img width="2750" height="1746" alt="image" src="https://github.com/user-attachments/assets/cf7115b3-360d-47ae-be8b-567702efedfb" />
 
 ### 1. Intake and Feeding
 *Material flow · units 1, 2*
