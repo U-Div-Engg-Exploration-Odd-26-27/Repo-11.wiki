@@ -67,27 +67,6 @@
 | Power source | Battery | AC supply | Solar panel | Battery+Solar panel |
 
 ## Function Tree
+<img width="1291" height="816" alt="Gemini_Generated_Image_9ejokb9ejokb9ejo" src="https://github.com/user-attachments/assets/16db0702-7350-4ac3-b460-80b6e608cc60" />
 
-**Compost Making Project**
 
-**Main Function:** Turn kitchen and garden waste into nutrient-rich compost.
-
-### 1. Shred & Mix
-*Reduce size and mix for better decomposition.*
-- Shred blades (fragments the waste into smaller pieces)
-- Rotate blades (mixes the material completely)
-- Ensure uniform mixing (even particle size)
-
-### 2. Control Heat
-*Control temperature for optimal decomposition.*
-- Sensor-based heat monitoring
-- Regulated heating or cooling as needed
-
-### 3. Manage Moisture
-*Keep the right moisture level for decomposition.*
-- Collect excess liquid separately
-- Drainage mechanism prevents moisture accumulation
-
-### 4. Collect Compost
-*Store the final product for use.*
-- Processed solid material is collected in a removable tray for easy extraction
