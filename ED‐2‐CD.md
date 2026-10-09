@@ -45,7 +45,7 @@
 ## Morphological Chart
 
 | Function | Option 1 | Option 2 | Option 3 | Option 4 |
-|---|---|---|---|---|
+|----------|----------|----------|----------|----------|
 |  | 
 <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 45 46 (2)" src="https://github.com/user-attachments/assets/8debcada-650c-470c-9cce-e4bc827dd3fe" />
  | 
