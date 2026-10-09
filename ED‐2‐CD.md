@@ -45,55 +45,15 @@
 ## Morphological Chart
 
 | Function | Option 1 | Option 2 | Option 3 | Option 4 |
-|----------|----------|----------|----------|----------|
-|  | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 45 46 (2)" src="https://github.com/user-attachments/assets/8debcada-650c-470c-9cce-e4bc827dd3fe" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 19 (2)" src="https://github.com/user-attachments/assets/87888d1f-f51e-40d1-a8b9-bf9928d7902a" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 23 (2)" src="https://github.com/user-attachments/assets/ce8ca491-092c-4c84-867f-83095331f9aa" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 44 (1)" src="https://github.com/user-attachments/assets/33ea7731-93ba-4296-b0e9-4b9fa8872269" />
- |
-| Waste size reduction |
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 30 (2)" src="https://github.com/user-attachments/assets/b81c827c-b163-4f17-9735-5546b7fdbaea" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 30 (2)" src="https://github.com/user-attachments/assets/73ea7a66-f5e8-4f1d-b81d-cd2a9aa6b750" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 33 (2)" src="https://github.com/user-attachments/assets/bfb15d63-04fd-484f-81a3-df2abbe2b82f" />
-| 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 53 (1)" src="https://github.com/user-attachments/assets/6fefcb1d-ff7c-4044-b315-5669f215fd30" />
- |
-| Mixing/composting | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 46 14 (2)" src="https://github.com/user-attachments/assets/5b2b1757-ad15-4bf5-8f33-c748026e3f19" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 38 (2)" src="https://github.com/user-attachments/assets/049d45d2-cf9c-44ff-bc05-3cfb55fa94c8" />
-| 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 52 (2)" src="https://github.com/user-attachments/assets/7bfe6638-6eb1-42a1-95fa-5f19ee450ac1" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 50 02 (1)" src="https://github.com/user-attachments/assets/7c626138-7ef7-44d7-be3a-c2f87ba8ad6a" />
+|---|---|---|---|---|
+| Waste input | <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 45 46 (2)" src="https://github.com/user-attachments/assets/8debcada-650c-470c-9cce-e4bc827dd3fe" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 19 (2)" src="https://github.com/user-attachments/assets/87888d1f-f51e-40d1-a8b9-bf9928d7902a" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 23 (2)" src="https://github.com/user-attachments/assets/ce8ca491-092c-4c84-867f-83095331f9aa" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 44 (1)" src="https://github.com/user-attachments/assets/33ea7731-93ba-4296-b0e9-4b9fa8872269" />|
+| Waste size reduction |<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 30 (2)" src="https://github.com/user-attachments/assets/b81c827c-b163-4f17-9735-5546b7fdbaea" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 30 (2)" src="https://github.com/user-attachments/assets/73ea7a66-f5e8-4f1d-b81d-cd2a9aa6b750" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 33 (2)" src="https://github.com/user-attachments/assets/bfb15d63-04fd-484f-81a3-df2abbe2b82f" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 53 (1)" src="https://github.com/user-attachments/assets/6fefcb1d-ff7c-4044-b315-5669f215fd30" />|
+| Mixing/composting | <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 46 14 (2)" src="https://github.com/user-attachments/assets/5b2b1757-ad15-4bf5-8f33-c748026e3f19" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 38 (2)" src="https://github.com/user-attachments/assets/049d45d2-cf9c-44ff-bc05-3cfb55fa94c8" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 52 (2)" src="https://github.com/user-attachments/assets/7bfe6638-6eb1-42a1-95fa-5f19ee450ac1" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 50 02 (1)" src="https://github.com/user-attachments/assets/7c626138-7ef7-44d7-be3a-c2f87ba8ad6a" />
  |
 | Heating/drying | Heating plate | Heating coil | Hot-air blower | Solar heater |
 | Moisture/air control | Ventilation fan | Air vents | Exhaust blower | Natural ventilation |
-| Compost collection | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 46 55 (2)" src="https://github.com/user-attachments/assets/1fa705c3-7f2e-4bb5-8b60-84d3458b7eeb" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 08 (2)" src="https://github.com/user-attachments/assets/e882d912-b287-496d-b8c3-5981219361d8" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 08 (2)" src="https://github.com/user-attachments/assets/305adde8-3fb1-46ff-9d2d-146d3b8de268" />
-| 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 53 (1)" src="https://github.com/user-attachments/assets/7f475a12-020a-4204-9d0b-2ba87d9efa77" />
- |
-| Power supply | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 07 (2)" src="https://github.com/user-attachments/assets/ef729ab0-1904-4797-b6a4-92d5886f7d66" />
- | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 14 (2)" src="https://github.com/user-attachments/assets/060232a8-47be-48bc-a78b-443b9f0647ab" />
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 07 (2)" src="https://github.com/user-attachments/assets/a3a50607-c600-4268-aae8-e4fd143f7911" />
-| 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 17 (2)" src="https://github.com/user-attachments/assets/598d06e2-54ef-4b0a-a335-9ee3efda1999" />
-6 | 
-<img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 50 26 (1)" src="https://github.com/user-attachments/assets/86f3db21-7d83-4868-b520-f340d8a4f9b5" />
- |
+| Compost collection | <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 46 55 (2)" src="https://github.com/user-attachments/assets/1fa705c3-7f2e-4bb5-8b60-84d3458b7eeb" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 08 (2)" src="https://github.com/user-attachments/assets/e882d912-b287-496d-b8c3-5981219361d8" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 08 (2)" src="https://github.com/user-attachments/assets/305adde8-3fb1-46ff-9d2d-146d3b8de268" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 53 (1)" src="https://github.com/user-attachments/assets/7f475a12-020a-4204-9d0b-2ba87d9efa77" />|
+| Power supply | <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 07 (2)" src="https://github.com/user-attachments/assets/ef729ab0-1904-4797-b6a4-92d5886f7d66" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 48 14 (2)" src="https://github.com/user-attachments/assets/060232a8-47be-48bc-a78b-443b9f0647ab" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 47 07 (2)" src="https://github.com/user-attachments/assets/a3a50607-c600-4268-aae8-e4fd143f7911" />| <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 49 17 (2)" src="https://github.com/user-attachments/assets/598d06e2-54ef-4b0a-a335-9ee3efda1999" />6 | <img width="90" height="41" alt="WhatsApp Image 2026-10-01 at 19 50 26 (1)" src="https://github.com/user-attachments/assets/86f3db21-7d83-4868-b520-f340d8a4f9b5" />|
 
 ## Concept Design
 
