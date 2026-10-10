@@ -1,9 +1,7 @@
 ## Activity 2.1: Functional Clustering
 
 **Compost Making Machine**
-
-Function clustering regrouped from the 5-unit function tree (22 sub-functions).
-<img width="2750" height="1746" alt="image" src="https://github.com/user-attachments/assets/cf7115b3-360d-47ae-be8b-567702efedfb" />
+<img width="2446" height="1190" alt="rev funxn cluster" src="https://github.com/user-attachments/assets/55d01268-5688-49fd-b4cf-95ee4a4fb2af" />
 
 
 ## Activity 2.2: Subsystem List
