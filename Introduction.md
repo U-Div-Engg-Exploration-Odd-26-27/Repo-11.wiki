@@ -1,3 +1,2 @@
-Welcome to our Engineering Exploration project on designing and building a compost making machine! Developed by Team 11 from First-Year Division U, this project brings together five dedicated student team members—
-----------Nimisha,Akshat,Karthik,Ritisha,Prajwal-----------------------------------------------------
+Welcome to our Engineering Exploration project on designing and building a compost making machine! Developed by Team 11 from First-Year Division U, this project brings together five dedicated student team members — Nimisha,Akshat,Karthik,Ritisha,Prajwal.
 Through this undertaking, our team aims to apply fundamental engineering principles, practical problem-solving, and collaborative design strategies to construct an efficient, sustainable solution for managing kitchen food waste. We are excited to present our journey, system design, and technical findings throughout this work.
