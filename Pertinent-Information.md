@@ -1,4 +1,4 @@
-Pertinent Information - Prajwal
+_**Pertinent Information - Prajwal**_
 <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/8cd6a5cb-2793-487f-b79e-18d2d6f48b6f" />
 ## 1. Specifications
 
@@ -47,7 +47,8 @@ Pertinent Information - Prajwal
 * **Fully automatic** — no manual turning or mixing required
 * **Foot pedal** for hands-free lid operation
 
-Pertinent Information - Akshat
+_**Pertinent Information - Akshat**_
+
 ## 1.1 Basic Survey and Requirements
 
 ### Observations from a Literary Survey
@@ -150,7 +151,8 @@ Bokashi compost maker powder (refill/starter) sold separately at ₹780.
 - Requires continuous power supply (not battery/solar)
 - Lower daily capacity (~2.3 kg) compared to industrial automatic composters
 
-Pertinent Information - Karthik
+_**Pertinent Information - Karthik**_
+
 <img width="1600" height="842" alt="WhatsApp Image 2026-09-30 at 7 26 38 AM" src="https://github.com/user-attachments/assets/053af8ec-918c-44b6-829f-5214d81da089" />
 ## 1. Specifications
 
@@ -319,7 +321,8 @@ The Premium is the closest competitor to our design. Its strengths are very low 
 
 *Prices and availability can change. Verify on the DOSTBin site before relying on them.*
 
-Pertinent Information - Ritisha
+_**Pertinent Information - Ritisha**_
+
 <img width="1043" height="1074" alt="WhatsApp Image 2026-10-05 at 9 36 49 AM" src="https://github.com/user-attachments/assets/fd045b0a-5ed3-46a1-99ee-ce9bb4d5d0ea" />
 
 
@@ -384,7 +387,8 @@ Pertinent Information - Ritisha
 * **Odor-Free Filtration** — Utilizes an advanced activated carbon filter system to capture smell during breakdown.
 * **Quiet Operation** — Runs silently in the background, making it suitable for countertop or apartment living.
 
-Pertinent Information - Nimishambika
+_**Pertinent Information - Nimishambika**_
+
 # NatureMill Automatic Composter – Existing Machine Study
 
 Platform-Based Development | First-Year Engineering Exploration
