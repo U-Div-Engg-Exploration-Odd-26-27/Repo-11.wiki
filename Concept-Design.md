@@ -103,6 +103,8 @@ safety, portability, and standard compliance while trading off slightly on cost.
 ## Task 3: Justification for the Scores Given
 
 ### Design 1
+<img width="899" height="1599" alt="WhatsApp Image 2026-11-07 at 1 58 22 PM" src="https://github.com/user-attachments/assets/5bc150cf-44b0-47bc-9485-5a3fa3ad76c5" />
+
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | 0 | Enclosed heated chamber with similar electrical/thermal safety profile as the datum design |
@@ -112,6 +114,8 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Cost | -5 | Heating coil, motor, and control electronics in one compact unit raise cost well above datum |
 
 ### Design 2 (Datum)
+<img width="1171" height="886" alt="karthik design" src="https://github.com/user-attachments/assets/d9e8c5f2-37c7-42eb-b988-2d6a8d53c02d" />
+
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | datum | — |
@@ -121,6 +125,8 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Cost | datum | — |
 
 ### Design 3
+<img width="1600" height="1288" alt="design-3" src="https://github.com/user-attachments/assets/7cac640d-c7e4-4440-bfb5-d7ebd1708211" />
+
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | 0 | Comparable enclosure and electrical safety to datum |
@@ -130,6 +136,8 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Cost | 10 | Off-the-shelf mixer grinder blades for shredding and a ceramic bulb holder for heating instead of custom-fabricated parts, making it significantly cheaper |
 
 ### Design 4
+<img width="1600" height="900" alt="design-4" src="https://github.com/user-attachments/assets/9766557a-b552-45c1-9629-9f08e7ad8972" />
+
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | 0 | Similar safety profile to datum (enclosed drum, standard motor guarding) |
@@ -139,6 +147,8 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Cost | 0 | Larger frame and drum offset by a simpler single-motor drive, net cost similar to datum |
 
 ### Design 5
+<img width="1200" height="1289" alt="design 5" src="https://github.com/user-attachments/assets/5b154df5-2d8f-48c4-99c1-536e0cc984ae" />
+
 | Objective | Score Allocated | Justification |
 |---|---|---|
 | Safety | 0 | Comparable enclosure and safety features to datum |
@@ -146,3 +156,5 @@ safety, portability, and standard compliance while trading off slightly on cost.
 | Portability | -8 | Hopper adds height and bulk, making it harder to move than the compact datum |
 | Use of standard | 0 | Comparable standard components to datum |
 | Cost | 5 | Hopper feed mechanism adds modest cost over datum, less than the more complex twin-shaft design |
+
+
