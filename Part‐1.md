@@ -1,6 +1,7 @@
 <img width="863" height="1152" alt="shredder" src="https://github.com/user-attachments/assets/23aaa98f-56f0-42d6-8dd4-642c16163351" />
 <html>
 <body>
+
 This repository contains the model of the upper shredder unit developed as part of an Automatic Compost Making Machine.
 
 The shredder unit is designed as the initial processing stage of the machine, where organic waste is shredded into smaller pieces to facilitate subsequent composting operations.
