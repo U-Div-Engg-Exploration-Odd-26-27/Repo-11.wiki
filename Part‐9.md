@@ -11,7 +11,7 @@ This component provides convenient access for loading organic waste while suppor
 
 <html>
 <body>
-<!--StartFragment--><h2><span><strong>2. Dimensions</strong></span></h2><div>Dimensions extracted from STL</div><div><div>
+<!--StartFragment--><h2><span><strong>2. Dimensions</strong></span></h2><div>>
 Parameter | Dimension
 -- | --
 Length | 154.20 mm
