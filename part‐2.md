@@ -1,4 +1,6 @@
-<img width="1138" height="955" alt="WhatsApp Image 2026-12-17 at 9 27 25 PM" src="https://github.com/user-attachments/assets/0eb8613d-2f8b-4c66-bd9c-7e9f2dd1c90c" />
+
+<img width="863" height="1152" alt="WhatsApp Image 2026-12-18 at 3 27 50 PM" src="https://github.com/user-attachments/assets/dee931bf-8ab7-4070-88c0-979c794ec506" />
+
 The container is specially designed with the perforated holes at the bottom to help the preparation of the compost and drain the liquid leachate
 This repository contains the model of Part No. 2, developed as part of an Automatic Compost Making Machine project.
  It forms part of the mechanical assembly of an automated organic waste-processing system designed for a target compost batch capacity of 1.5 kg.
