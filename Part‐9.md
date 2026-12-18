@@ -1,5 +1,6 @@
 
-<img width="1324" height="640" alt="WhatsApp Image 2026-12-18 at 2 59 08 PM" src="https://github.com/user-attachments/assets/b9fb7b1a-0b00-4c54-9742-60b0ec988982" />
+<img width="863" height="1152" alt="WhatsApp Image 2026-12-18 at 3 32 30 PM" src="https://github.com/user-attachments/assets/40b286c6-9994-4ca4-9677-4984a2958c55" />
+
 
 1. Part Description
 The Funnel Top Flap is a movable cover designed to be attached to the top of the funnel connected to the main shredder unit of the Automatic Compost Making Machine. It acts as an opening and closing flap through which organic waste is fed into the shredder.
