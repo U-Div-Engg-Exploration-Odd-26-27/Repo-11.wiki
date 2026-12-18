@@ -1,4 +1,6 @@
-<img width="1139" height="715" alt="WhatsApp Image 2026-12-18 at 2 13 53 PM" src="https://github.com/user-attachments/assets/40abe04e-6780-44c3-b4a8-a136808ff975" />
+
+<img width="863" height="1152" alt="WhatsApp Image 2026-12-18 at 3 31 27 PM" src="https://github.com/user-attachments/assets/173a6b34-7eda-442f-bb80-c94136c3163a" />
+
 The Leachate Collection Tray is a rectangular container attached to the bottom of the Automatic Compost Making Machine. It is designed to collect excess liquid (leachate) released from the compost material during the composting process. The tray has raised side walls to prevent liquid spillage and provides a convenient space for collecting and removing the drained liquid. It helps maintain cleanliness and prevents leakage around the machine.
 <html>
 <body>
