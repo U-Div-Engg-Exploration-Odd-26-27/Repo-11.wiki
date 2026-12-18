@@ -1,4 +1,6 @@
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 2 48 31 PM" src="https://github.com/user-attachments/assets/13df099a-5aeb-4b91-946d-96b913dbe3f1" />
+
+<img width="863" height="1152" alt="WhatsApp Image 2026-12-18 at 4 20 50 PM" src="https://github.com/user-attachments/assets/452e53be-58d9-4395-b615-8d4d10615786" />
+
 1. Part Description
 The Gear Lock Connector Attachment is a mechanical supporting component designed to attach to the previously designed Gear Lock Mechanism (Part No. 07). It works together with the previous connector part to establish a secure connection between the DC motor and the main container's rotating mechanism.
 
