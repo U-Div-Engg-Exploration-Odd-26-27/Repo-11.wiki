@@ -1,4 +1,6 @@
-<img width="853" height="764" alt="WhatsApp Image 2026-12-18 at 2 30 39 PM" src="https://github.com/user-attachments/assets/cbb5f532-82ab-497a-affc-1a20448ab143" />
+
+<img width="1152" height="863" alt="WhatsApp Image 2026-12-18 at 4 15 00 PM" src="https://github.com/user-attachments/assets/151a0dd8-bdb6-4ecf-9884-67fa9fe7595c" />
+
 1. Part Description
 The Gear Lock Mechanism is a mechanical coupling component used to connect the main compost container with the DC motor. It helps establish a secure connection between the motor and the rotating mechanism of the container, allowing the motor to transmit rotational motion to the inner blades.
 When the DC motor operates, the gear lock mechanism transfers the rotational movement required to rotate the inner blades inside the main container. This helps in mixing and moving the compost material during the composting process.
