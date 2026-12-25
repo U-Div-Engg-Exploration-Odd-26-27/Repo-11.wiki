@@ -1,5 +1,5 @@
 
-<img width="850" height="775" alt="WhatsApp Image 2026-12-17 at 9 10 09 PM" src="https://github.com/user-attachments/assets/2dcf5880-b10e-44b2-8a92-977961906dc2" />
+<img width="863" height="1152" alt="WhatsApp Image 2026-12-25 at 12 54 08 PM" src="https://github.com/user-attachments/assets/36e26b79-42be-4944-ac16-88e6a607a599" />
 
    This repository contains the  model of Part No. 3, developed as a mechanical component of the Automatic Compost Making Machine project.
 
