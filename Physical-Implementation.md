@@ -128,7 +128,7 @@ How it helps our compost project
 Makes it easy to add waste to the composter
 Keeps the compost covered, which helps control smell and pests
 
-**__Part:5__**
+_**__Part:5__**_
 <img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/001531f5-3047-42aa-8011-ea4e705ec4df" />
 
 
