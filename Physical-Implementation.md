@@ -127,3 +127,6 @@ Lid size | 159 × 115 mm, 8.4 mm thick
 How it helps our compost project
 Makes it easy to add waste to the composter
 Keeps the compost covered, which helps control smell and pests
+
+**__Part:5__**
+
