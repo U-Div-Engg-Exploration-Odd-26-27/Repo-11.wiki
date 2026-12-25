@@ -101,3 +101,6 @@ Support mechanical integration with other designed components.
 
 Contribute to the development of a compact automated compost-processing system.
 
+**___Part:4___**
+**___INLET___**
+
