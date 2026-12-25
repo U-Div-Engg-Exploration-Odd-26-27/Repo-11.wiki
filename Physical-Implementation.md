@@ -64,7 +64,7 @@ Manufacturing Method | 3D Printing (Planned)
 </html>
 The component is an individual mechanical element developed for integration into the Automatic Compost Making Machine. Its 3D geometry supports mechanical assembly planning, dimensional verification and prototype development.
 
-**_Part: 3 _**
+__**_Part: 3 _**__
 THE OUTER BODY
 <img width="863" height="1152" alt="WhatsApp Image 2026-12-25 at 12 54 08 PM" src="https://github.com/user-attachments/assets/9873488b-4fdb-4bd4-a138-0ddbde01c94a" />
 
